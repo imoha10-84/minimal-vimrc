@@ -1,0 +1,21 @@
+# Profile names are validated by install.sh.
+[default]
+tabstop = 2
+shiftwidth = 2
+expandtab = true
+number = true
+relativenumber = true
+
+[python]
+tabstop = 4
+shiftwidth = 4
+expandtab = true
+number = true
+relativenumber = true
+
+[go]
+tabstop = 4
+shiftwidth = 4
+expandtab = false
+number = true
+relativenumber = true
